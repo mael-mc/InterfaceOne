@@ -1,0 +1,125 @@
+/*
+ * Empty Stylesheet file.
+ */
+
+.mainFxmlClass {
+
+}
+
+
+/* Fondo general */
+
+.root {
+
+    -fx-background-color: #F5F7FA;
+
+}
+
+
+/* Tarjeta del formulario */
+
+.contenedor {
+
+    -fx-background-color: white;
+
+    -fx-background-radius: 15;
+
+    -fx-padding: 30;
+
+    -fx-effect: dropshadow(
+        gaussian,
+        rgba(0,0,0,0.15),
+        15,
+        0.2,
+        0,
+        5
+    );
+
+}
+
+
+
+/* Título */
+
+.titulo {
+
+    -fx-font-size: 24px;
+
+    -fx-font-weight: bold;
+
+    -fx-text-fill: #263238;
+
+}
+
+
+
+/* Campos */
+
+.campo {
+
+    -fx-pref-height: 38;
+
+    -fx-background-radius: 8;
+
+    -fx-border-radius: 8;
+
+    -fx-border-color: #D0D7DE;
+
+    -fx-background-color: #FFFFFF;
+
+    -fx-padding: 8;
+
+}
+
+
+.campo:focused {
+
+    -fx-border-color: #2196F3;
+
+}
+
+
+
+/* Botón principal */
+
+.boton-principal {
+
+
+    -fx-background-color: #2196F3;
+
+    -fx-text-fill: white;
+
+    -fx-font-weight: bold;
+
+    -fx-background-radius: 8;
+
+
+
+}
+
+
+.boton-principal:hover {
+
+    -fx-background-color: #1976D2;
+
+}
+
+
+
+/* Botón secundario */
+
+
+.boton-secundario {
+
+
+    -fx-background-color: transparent;
+
+    -fx-border-color: #B0BEC5;
+
+    -fx-border-radius: 8;
+
+    -fx-background-radius: 8;
+
+
+}
+

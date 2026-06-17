@@ -1,0 +1,223 @@
+/*
+ * Empty Stylesheet file.
+ */
+
+.mainFxmlClass {
+
+}
+
+
+/* Fondo principal */
+
+.root {
+
+    -fx-background-color: linear-gradient(
+        to bottom right,
+        #E3F2FD,
+        #F8FAFC
+    );
+
+}
+
+
+
+/* Contenedor principal */
+
+.contenedor {
+
+    -fx-background-color: #FFFFFF;
+
+    -fx-background-radius: 20;
+
+    -fx-padding: 35;
+
+    -fx-pref-width: 420;
+
+    -fx-effect: dropshadow(
+        gaussian,
+        rgba(0,0,0,0.18),
+        20,
+        0.25,
+        0,
+        8
+    );
+
+}
+
+
+
+/* Título */
+
+.titulo {
+
+    -fx-font-family: "Segoe UI";
+
+    -fx-font-size: 26px;
+
+    -fx-font-weight: 700;
+
+    -fx-text-fill: #1E293B;
+
+}
+
+
+
+/* Etiquetas */
+
+.label {
+
+    -fx-font-size: 13px;
+
+    -fx-font-weight: bold;
+
+    -fx-text-fill: #475569;
+
+}
+
+
+
+/* Campos de texto */
+
+
+.campo {
+
+    -fx-pref-height: 42px;
+
+    -fx-font-size: 14px;
+
+    -fx-background-color: #F8FAFC;
+
+    -fx-border-color: #CBD5E1;
+
+    -fx-border-width: 1.5;
+
+    -fx-border-radius: 12;
+
+    -fx-background-radius: 12;
+
+    -fx-padding: 10;
+
+}
+
+
+
+.campo:hover {
+
+    -fx-border-color: #94A3B8;
+
+}
+
+
+
+.campo:focused {
+
+
+    -fx-background-color: white;
+
+    -fx-border-color: #6366F1;
+
+    -fx-effect: dropshadow(
+        gaussian,
+        rgba(99,102,241,0.25),
+        8,
+        0.2,
+        0,
+        2
+    );
+
+}
+
+
+
+/* Botón guardar */
+
+
+.boton-principal {
+
+    -fx-background-color: #6366F1;
+
+    -fx-text-fill: white;
+
+    -fx-font-size: 14px;
+
+    -fx-font-weight: bold;
+
+    -fx-background-radius: 12;
+
+    -fx-cursor: hand;
+
+    -fx-padding: 12 30;
+
+}
+
+
+
+.boton-principal:hover {
+
+
+    -fx-background-color: #4F46E5;
+
+}
+
+
+
+.boton-principal:pressed {
+
+
+    -fx-background-color: #3730A3;
+
+}
+
+
+
+/* Botón cancelar */
+
+
+.boton-secundario {
+
+
+    -fx-background-color: #F1F5F9;
+
+    -fx-text-fill: #334155;
+
+    -fx-font-weight: bold;
+
+    -fx-background-radius: 12;
+
+    -fx-border-radius: 12;
+
+    -fx-padding: 12 30;
+
+    -fx-cursor: hand;
+
+}
+
+
+
+.boton-secundario:hover {
+
+
+    -fx-background-color: #E2E8F0;
+
+}
+
+
+
+/* Animación visual para botones */
+
+.button {
+
+
+    -fx-transition: all 0.3s;
+
+}
+
+
+
+/* PasswordField hereda estilo */
+
+.password-field {
+
+    -fx-background-radius: 12;
+
+}
